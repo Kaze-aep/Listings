@@ -1,0 +1,94 @@
+* {
+  font-family: poppins;
+}
+.background {
+  /* height: 100vh; */
+  display: flex;
+  justify-content: space-between;
+}
+.basic,
+.advanced,
+.standard {
+  background: linear-gradient(
+    to bottom,
+    rgb(215, 215, 215),
+    rgb(255, 255, 255)
+  );
+  width: 30%;
+  /* height: 95vh; */
+  color: rgb(141, 141, 141);
+}
+.money {
+  margin-top: 60px;
+  padding-left: 30%;
+  font-size: 50px;
+  background-color: rgb(0, 251, 255);
+  color: white;
+}
+.info {
+  padding-right: 50px;
+  text-align: center;
+  color: black;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.buy {
+  padding-left: 5px;
+  display: inline-block;
+  padding-top: 20px;
+  padding-bottom: 12px;
+  background-color: rgba(128, 128, 128, 0.142);
+  margin-left: 100px;
+  margin-top: 20px;
+  width: 100px;
+  border: none;
+  margin-top: 40px;
+}
+.buy:hover {
+  background-color: rgb(0, 251, 255);
+  color: white;
+}
+
+.money-1 {
+  padding-left: 30%;
+  font-size: 50px;
+  background-color: rgb(255, 0, 208);
+  color: white;
+}
+.buy1 {
+  padding-left: 5px;
+  display: inline-block;
+  padding-top: 20px;
+  padding-bottom: 12px;
+  background-color: rgba(128, 128, 128, 0.142);
+  margin-left: 100px;
+  margin-top: 20px;
+  width: 100px;
+  border: none;
+}
+.buy1:hover {
+  background-color: rgb(255, 0, 208);
+  color: white;
+}
+.money2 {
+  padding-left: 30%;
+  font-size: 50px;
+  background-color: rgb(231, 162, 0);
+  color: white;
+}
+.buy2 {
+  padding-left: 5px;
+  display: inline-block;
+  padding-top: 20px;
+  padding-bottom: 12px;
+  background-color: rgba(128, 128, 128, 0.142);
+  margin-left: 100px;
+  margin-top: 20px;
+  width: 100px;
+  border: none;
+}
+.buy2:hover {
+  background-color: rgb(231, 162, 0);
+  color: white;
+}
